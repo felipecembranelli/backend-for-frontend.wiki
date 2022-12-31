@@ -18,8 +18,9 @@ https://docs.duendesoftware.com/identityserver/v5/overview/big_picture/
 
 * Duende IdentityServer (.NET Implementation)
 * NodeJs library:
-
-
+** https://fusebit.io/blog/nodejs-oauth-libraries/?utm_source=www.google.com&utm_medium=referral&utm_campaign=none
+** https://medium.com/@nitesh_17214/oauth-2-0-authorization-server-using-nodejs-and-expressjs-cf65860fed1e
+** https://www.telerik.com/blogs/implementing-oauth-2-using-node-js
 
 ## Other References
 
