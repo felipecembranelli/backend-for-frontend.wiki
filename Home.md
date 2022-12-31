@@ -8,7 +8,15 @@ https://docs.duendesoftware.com/identityserver/v5/overview/big_picture/
 
 ![](https://github.com/felipecembranelli/backend-for-frontend/blob/main/protocols.png)
 
-https://www.codemag.com/Article/2203081/A-Deep-Dive-into-the-Back-End-for-Front-End-Pattern
 
-Libraries
-Duende IdentityServer
+## Libraries
+
+* Duende IdentityServer (.NET Implementation)
+* NodeJs library:
+
+
+
+## Other References
+
+* .NET Sample implementation : https://www.codemag.com/Article/2203081/A-Deep-Dive-into-the-Back-End-for-Front-End-Pattern
+* What is a Bff and how to build one: https://abstarreveld.medium.com/what-is-a-bff-and-how-to-build-one-e2a2b78cfc43
