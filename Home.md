@@ -23,5 +23,5 @@ https://docs.duendesoftware.com/identityserver/v5/overview/big_picture/
 * > https://www.telerik.com/blogs/implementing-oauth-2-using-node-js
 
 ## Other References
-
+https://dev.to/damikun/web-app-security-understanding-the-meaning-of-the-bff-pattern-i85
 
